@@ -70,3 +70,23 @@ It can be used in the [A2A Sample multi agent demo](https://github.com/a2aprojec
 ## License
 
 The code is licensed under the ASL 2.0, see [LICENSE](./LICENSE).
+
+## How to set things up (in Emmanuel setup)
+
+Assumes:
+- macOS
+- just installed
+- asdf install run for .tool-versions incorporation
+- Open AI, Gemini and The Movie Database keys
+- podman or docker
+
+Steps
+- open a terminal for each of these commands in IntelliJ IDEA
+- Go to 0-weather-agent
+  - run `quarkus dev`
+- Go to ../a2a-samples/samples/js/src/agents/movie-agent
+  - run `just start` shortcut for `npm run agents:movie-agent`
+- Go to 2-agentic-todo-app
+  - run `just start-infra`
+- Go to 2-agentic-todo-app
+  - run `quarkus dev`
