@@ -21,7 +21,7 @@ The demos have the following parts
 * A Quarkus based agentic Todo application implementing A2A Client
 * A2A Inspector (outside this repo)
 
-##W The Quarkus Weather Agent
+### The Quarkus Weather Agent
 
 It's a A2A server.
 
