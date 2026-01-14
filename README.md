@@ -90,3 +90,13 @@ Steps
   - run `just start-infra`
 - Go to 2-agentic-todo-app
   - run `quarkus dev`
+
+## 5 mins demo
+
+- Show weather agent call
+- Show Movie call
+- show applciations.properties
+  - urls
+- show AgentSelector
+  - routing
+- show 
