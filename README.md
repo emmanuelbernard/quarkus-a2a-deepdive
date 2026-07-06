@@ -1,6 +1,6 @@
 # A2A deep dive - Quarkus Examples
 
-Code shown in Devoxx Belgium 2025 deep dive:
+Code shown in Devoxx France 2026 deep dive:
 On standards and AI agents: a walkthrough of MCP, A2A, ADK and more
 
 Specifically the A2A demos
@@ -90,6 +90,13 @@ Steps
     - run `just start-infra`
 - Go to 2-agentic-todo-app
     - run `quarkus dev`
+- Go to ../a2a-inspector
+    - install
+        - uv sync
+        - cd frontend ; npm install ; cd ..
+        - chmod +x scripts/run.sh
+    - run
+        - bash scripts/run.sh
 
 ## 5 mins demo
 
