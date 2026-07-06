@@ -1,6 +1,6 @@
 # A2A deep dive - Quarkus Examples
 
-Code shown in Devoxx France 2026 deep dive:
+Code shown in RivieraDev 2026 deep dive:
 On standards and AI agents: a walkthrough of MCP, A2A, ADK and more
 
 Specifically the A2A demos
