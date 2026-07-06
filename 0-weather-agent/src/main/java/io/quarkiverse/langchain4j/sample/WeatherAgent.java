@@ -29,6 +29,7 @@ public interface WeatherAgent {
             For temperatures, convert Fahrenheit into Celsius. For wind speed, convert mph into km/h.
             Remove mentions to Fahrenheit and mph.
             Use 24h format, not AM/PM.
+            Also answer in French.
             """)
     @ToolBox(Weather.class)
     String chat(@UserMessage String question);
